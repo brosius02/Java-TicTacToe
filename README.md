@@ -1,52 +1,32 @@
 # Java-TicTacToe
-<hr>
 
+A classic Tic-Tac-Toe game originally written as a console application in 2019, now with a modern Swing GUI branch.
 
-### Controls
-<img src="tictactoe.JPG" height="150" width="150">
+## Modern GUI (branch: `modern-gui`)
 
--You will be asked to choose which location you would like to place your 'X' character. <br>
--You will then play until you or the computer wins
-  
-### Getting Started
+- Clean 3×3 button grid
+- Unbeatable minimax AI (with alpha-beta pruning)
+- Status messages and restart button
+- Simple, responsive Swing interface
 
-Follow these instructions to download a release version of this program and to learn how to install it.
+### Run the GUI
 
-### Prerequisites
+```bash
+# From the project root (after cloning and checking out modern-gui)
+javac -d out src/Main.java src/Games/TicTacToeGUI.java
+java -cp out Main
+```
 
-Current versions work on all platforms.
+Or open in IntelliJ / any IDE and run `Main` or `TicTacToeGUI`.
 
-<br>
+## Original Console Version
 
-You can download the Repository from [here](https://github.com/brosius02/Java-TicTacToe/releases).
-
-
-## How to Install
-
-Follow these instructions to unpackage and install releases found on our [release page](https://github.com/brosius02/Java-TicTacToe/releases).
-
-Navigate to your download location. Typically in your downloads folder.
-
-Now open the jar file. 
-
-If you have a different release version, replace the "0.1" with the correct version.
-
-
-Now navigate to the unpackaged files.
-
-Again if you have a different release version, replace the "0.1" with the correct version.
-
-
-And it's downloaded! Now you can break bricks whenever you please.
+The original console-based game with ASCII art remains on the `master` branch.
 
 ## Authors
 
-* **John Brosius
+* **John Brosius** (original) + modern GUI improvements
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0 - see the [LICENSE.md](LICENSE.md) file for details
-
-## Acknowledgments
-
-* John Brosius 5/22/2019
+GNU General Public License v3.0 — see [LICENSE](LICENSE)
